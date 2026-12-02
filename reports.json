@@ -1,0 +1,7 @@
+[
+  {"Id":"EF-261202-10001","ReporterName":"Ama Mensah","Location":"Kasoa","Category":"Plastic","Description":"Overflowing public bin beside the market entrance.","Date":"02 Dec 2026, 10:12","Status":"Pending"},
+  {"Id":"EF-261202-10002","ReporterName":"Kofi Arthur","Location":"Tema","Category":"Organic","Description":"Food waste accumulation near the lorry station.","Date":"02 Dec 2026, 07:15","Status":"Assigned"},
+  {"Id":"EF-261201-10003","ReporterName":"Esi Ofori","Location":"Accra","Category":"General","Description":"Illegal dumping along the roadside.","Date":"01 Dec 2026, 15:20","Status":"Resolved"},
+  {"Id":"EF-261201-10004","ReporterName":"Daniel Boateng","Location":"Cape Coast","Category":"Metal","Description":"Scrap metal and mixed refuse require collection.","Date":"01 Dec 2026, 11:45","Status":"Assigned"},
+  {"Id":"EF-261201-10005","ReporterName":"Adwoa Serwaa","Location":"Madina","Category":"Plastic","Description":"Plastic bottles scattered around a drainage channel.","Date":"01 Dec 2026, 09:30","Status":"Resolved"}
+]

@@ -1,0 +1,10 @@
+{
+  "Vehicles": [
+    {"Id":"VH-1001","Name":"Eco Truck 01","Plate":"GR-4821-24","Type":"Compactor","Status":"On Route"},
+    {"Id":"VH-1002","Name":"Eco Truck 02","Plate":"CR-2104-25","Type":"Skip Loader","Status":"Available"}
+  ],
+  "Teams": [
+    {"Id":"TM-1001","Name":"Accra North Team","Lead":"Kwame Owusu","Zone":"Accra"},
+    {"Id":"TM-1002","Name":"Kasoa Operations","Lead":"Abena Asare","Zone":"Kasoa"}
+  ]
+}
